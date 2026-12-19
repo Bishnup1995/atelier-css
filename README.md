@@ -201,6 +201,19 @@ THEMES.forEach((t) => console.log(t.id, t.name, t.mode, t.accent));
 
 ---
 
+## AI Coding Agent Skill (`SKILL.md`)
+
+Using **Antigravity, Claude Code, Cursor, or Codex** to build your UI? Install the bundled [`atelier-css` Agent Skill](./skills/atelier-css/SKILL.md) so your coding agent automatically uses the semantic token contract, never hardcodes hex colors, and wires React Flow / Tailwind v4 / `surfaces.css` cleanly across all 5 themes:
+
+```bash
+# Install via the open Skills CLI
+npx skills add Bishnup1995/atelier-css
+```
+
+Or copy [skills/atelier-css/SKILL.md](./skills/atelier-css/SKILL.md) directly into your project's skills folder (`.agents/skills/atelier-css/SKILL.md`, `.claude/skills/atelier-css/SKILL.md`, or `.gemini/antigravity/skills/atelier-css/SKILL.md`).
+
+---
+
 ## Package Exports
 
 | Import Path | Description |

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="atelier-css — 5-Theme CSS Token Pack for Modern Web Apps and React Flow">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="50%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#141024" />
+    </linearGradient>
+    <radialGradient id="aurora1" cx="25%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aurora2" cx="82%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="35%" stop-color="#22D3EE" />
+      <stop offset="70%" stop-color="#E2B765" />
+      <stop offset="100%" stop-color="#E05A33" />
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.22" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="2" y="2" width="876" height="216" rx="22" fill="url(#cardBg)" stroke="url(#strokeGrad)" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="2" y="2" width="876" height="216" rx="22" fill="url(#aurora1)" />
+  <rect x="2" y="2" width="876" height="216" rx="22" fill="url(#aurora2)" />
+  <rect x="10" y="10" width="860" height="200" rx="18" fill="url(#dotGrid)" />
+
+  <!-- Left emblem -->
+  <g transform="translate(56, 46)">
+    <rect x="0" y="0" width="128" height="128" rx="28" fill="#0F172A" fill-opacity="0.88" stroke="url(#strokeGrad)" stroke-width="2" />
+    <path d="M40 50 V78 Q40 86 48 86 H72" fill="none" stroke="url(#strokeGrad)" stroke-width="4" stroke-linecap="round" />
+    <path d="M54 40 H72" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round" opacity="0.9" />
+    <rect x="24" y="24" width="30" height="30" rx="8" fill="#4F46E5" stroke="#E0E7FF" stroke-width="1.5" />
+    <circle cx="39" cy="39" r="4.5" fill="#FFFFFF" />
+    <rect x="74" y="24" width="30" height="30" rx="8" fill="#083344" stroke="#22D3EE" stroke-width="2" />
+    <circle cx="89" cy="39" r="4.5" fill="#22D3EE" />
+    <rect x="74" y="72" width="30" height="30" rx="8" fill="#231A38" stroke="#E2B765" stroke-width="2" />
+    <circle cx="89" cy="87" r="4.5" fill="#E2B765" />
+    <circle cx="40" cy="86" r="5" fill="#E05A33" stroke="#FDFBF6" stroke-width="1.5" />
+  </g>
+
+  <!-- Title & subtitle -->
+  <g transform="translate(216, 86)">
+    <text x="0" y="0" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">atelier-css</text>
+    <text x="2" y="34" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="500" fill="#A7B4CC">Zero-dependency CSS token theme pack for web apps &amp; React Flow canvases</text>
+
+    <!-- 5 theme pills -->
+    <g transform="translate(0, 56)" font-family="JetBrains Mono, Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="106" height="28" rx="8" fill="#F3F5F9" />
+      <circle cx="14" cy="14" r="4.5" fill="#4F46E5" />
+      <text x="25" y="18" fill="#111827">neo-bento</text>
+
+      <rect x="116" y="0" width="112" height="28" rx="8" fill="#181822" stroke="#5654EC" stroke-width="1" />
+      <circle cx="130" cy="14" r="4.5" fill="#5654EC" />
+      <text x="141" y="18" fill="#F4F4F6">obsidian</text>
+
+      <rect x="238" y="0" width="114" height="28" rx="8" fill="#081630" stroke="#22D3EE" stroke-width="1" />
+      <circle cx="252" cy="14" r="4.5" fill="#22D3EE" />
+      <text x="263" y="18" fill="#E6F4FF">blueprint</text>
+
+      <rect x="362" y="0" width="98" height="28" rx="8" fill="#1C162B" stroke="#E2B765" stroke-width="1" />
+      <circle cx="376" cy="14" r="4.5" fill="#E2B765" />
+      <text x="387" y="18" fill="#F4EDE1">arcane</text>
+
+      <rect x="470" y="0" width="110" height="28" rx="8" fill="#F6F2EA" stroke="#1C2127" stroke-width="1" />
+      <circle cx="484" cy="14" r="4.5" fill="#E05A33" />
+      <text x="495" y="18" fill="#1C2127">drafting</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,327 @@
+/*
+ * atelier-css — Lightweight, zero-dependency CSS token theme pack
+ * License: MIT
+ *
+ * Themes:
+ *   - neo-bento          (Light, default :root)
+ *   - obsidian-aurora    (Dark glass + ambient aurora)
+ *   - cyber-blueprint    (Dark futuristic HUD)
+ *   - arcane-architect   (Dark fantasy atelier)
+ *   - hardware-drafting  (Warm editorial tactile light)
+ */
+
+:root {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* ==========================================================================
+   1. Neo-Tactile Bento (Light — Default)
+   ========================================================================== */
+:root,
+[data-theme="neo-bento"] {
+  color-scheme: light;
+
+  /* Core surfaces */
+  --bg: #F3F5F9;
+  --bg-2: #E8EDF5;
+  --surface: #FFFFFF;
+  --surface-2: #F7F9FC;
+
+  /* Borders */
+  --line: #DCE3EE;
+  --line-strong: #76859C;
+
+  /* Typography */
+  --text: #111827;
+  --muted: #475569;
+  --faint: #57657A;
+
+  /* Accent & semantic states */
+  --accent: #4F46E5;
+  --accent-soft: rgba(79, 70, 229, 0.11);
+  --on-accent: #FFFFFF;
+  --ok: #0F766E;
+  --warn: #B45309;
+  --bad: #DC2626;
+
+  /* Canvas & geometry */
+  --grid: #C5D0E0;
+  --shadow: 0 12px 32px -10px rgba(15, 23, 42, 0.09), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 6px -1px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-active: 0 0 0 3px rgba(79, 70, 229, 0.22), 0 14px 28px -8px rgba(79, 70, 229, 0.20);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 9999px;
+
+  /* Category tints: Indigo, Cyan, Violet, Rose */
+  --cat-1: #4F46E5;
+  --cat-1-soft: rgba(79, 70, 229, 0.12);
+  --cat-2: #0891B2;
+  --cat-2-soft: rgba(8, 145, 178, 0.12);
+  --cat-3: #7C3AED;
+  --cat-3-soft: rgba(124, 58, 237, 0.12);
+  --cat-4: #E11D48;
+  --cat-4-soft: rgba(225, 29, 72, 0.12);
+
+  /* Theme-character extensions */
+  --panel-blur: 0px;
+  --grid-size: 22px;
+  --node-border-width: 1px;
+  --keycap-shadow: none;
+  --canvas-backdrop: none;
+}
+
+/* ==========================================================================
+   2. Obsidian Aurora (Dark Glass)
+   ========================================================================== */
+[data-theme="obsidian-aurora"] {
+  color-scheme: dark;
+
+  /* Core surfaces */
+  --bg: #09090B;
+  --bg-2: #111116;
+  --surface: rgba(20, 20, 27, 0.80);
+  --surface-2: rgba(30, 30, 41, 0.86);
+
+  /* Borders */
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(196, 200, 226, 0.48);
+
+  /* Typography */
+  --text: #F4F4F6;
+  --muted: #A7AAB9;
+  --faint: #8E92A4;
+
+  /* Accent & semantic states */
+  --accent: #5654EC;
+  --accent-soft: rgba(99, 102, 241, 0.20);
+  --on-accent: #FFFFFF;
+  --ok: #34D399;
+  --warn: #FBBF24;
+  --bad: #FB7185;
+
+  /* Canvas & geometry */
+  --grid: rgba(161, 161, 186, 0.20);
+  --shadow: 0 22px 50px -12px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-sm: 0 4px 14px -2px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-active: 0 0 0 2px rgba(129, 140, 248, 0.65), 0 0 28px -2px rgba(99, 102, 241, 0.45);
+  --radius: 14px;
+  --radius-sm: 9px;
+  --radius-pill: 9999px;
+
+  /* Category tints: Electric Blue, Violet, Magenta Rose, Amber */
+  --cat-1: #60A5FA;
+  --cat-1-soft: rgba(96, 165, 250, 0.16);
+  --cat-2: #A78BFA;
+  --cat-2-soft: rgba(167, 139, 250, 0.16);
+  --cat-3: #F472B6;
+  --cat-3-soft: rgba(244, 114, 182, 0.16);
+  --cat-4: #FBBF24;
+  --cat-4-soft: rgba(251, 191, 36, 0.16);
+
+  /* Theme-character extensions */
+  --panel-blur: 16px;
+  --grid-size: 24px;
+  --node-border-width: 1px;
+  --keycap-shadow: none;
+  --canvas-backdrop:
+    radial-gradient(ellipse 60% 45% at 50% 0%, rgba(99, 102, 241, 0.18), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 85% 85%, rgba(168, 85, 247, 0.13), transparent 70%);
+}
+
+/* ==========================================================================
+   3. Cyber-Blueprint (Dark Futuristic HUD)
+   ========================================================================== */
+[data-theme="cyber-blueprint"] {
+  color-scheme: dark;
+
+  /* Core surfaces */
+  --bg: #050A18;
+  --bg-2: #081226;
+  --surface: rgba(10, 22, 46, 0.84);
+  --surface-2: rgba(15, 33, 66, 0.88);
+
+  /* Borders */
+  --line: rgba(34, 211, 238, 0.20);
+  --line-strong: rgba(56, 189, 248, 0.56);
+
+  /* Typography */
+  --text: #E6F4FF;
+  --muted: #93B7DA;
+  --faint: #7EA4CC;
+
+  /* Accent & semantic states */
+  --accent: #22D3EE;
+  --accent-soft: rgba(34, 211, 238, 0.15);
+  --on-accent: #04101E;
+  --ok: #2DD4BF;
+  --warn: #FBBF24;
+  --bad: #F87171;
+
+  /* Canvas & geometry */
+  --grid: rgba(34, 211, 238, 0.13);
+  --shadow: 0 20px 44px -10px rgba(2, 6, 18, 0.86), 0 0 24px -8px rgba(34, 211, 238, 0.18), inset 0 1px 0 rgba(34, 211, 238, 0.14);
+  --shadow-sm: 0 4px 12px -2px rgba(2, 6, 18, 0.70), inset 0 1px 0 rgba(34, 211, 238, 0.12);
+  --shadow-active: 0 0 0 2px #22D3EE, 0 0 26px rgba(34, 211, 238, 0.36);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-pill: 9999px;
+
+  /* Category tints: Electric Cyan, Indigo, Teal, Ultraviolet */
+  --cat-1: #22D3EE;
+  --cat-1-soft: rgba(34, 211, 238, 0.15);
+  --cat-2: #818CF8;
+  --cat-2-soft: rgba(129, 140, 248, 0.16);
+  --cat-3: #2DD4BF;
+  --cat-3-soft: rgba(45, 212, 191, 0.15);
+  --cat-4: #C084FC;
+  --cat-4-soft: rgba(192, 132, 252, 0.16);
+
+  /* Theme-character extensions */
+  --panel-blur: 14px;
+  --grid-size: 28px;
+  --node-border-width: 1px;
+  --keycap-shadow: none;
+  --canvas-backdrop:
+    radial-gradient(circle at 50% 48%, rgba(34, 211, 238, 0.10), transparent 52%),
+    radial-gradient(circle at 50% 48%, transparent 34%, rgba(34, 211, 238, 0.05) 34.4%, transparent 35%),
+    radial-gradient(circle at 50% 48%, transparent 52%, rgba(99, 102, 241, 0.05) 52.4%, transparent 53%);
+}
+
+/* ==========================================================================
+   4. Arcane Architect (Dark Fantasy Atelier)
+   ========================================================================== */
+[data-theme="arcane-architect"] {
+  color-scheme: dark;
+
+  /* Core surfaces */
+  --bg: #110E1B;
+  --bg-2: #181326;
+  --surface: rgba(25, 20, 38, 0.90);
+  --surface-2: rgba(35, 28, 53, 0.92);
+
+  /* Borders */
+  --line: rgba(226, 183, 101, 0.22);
+  --line-strong: rgba(226, 183, 101, 0.56);
+
+  /* Typography */
+  --text: #F4EDE1;
+  --muted: #C4B7A6;
+  --faint: #A49689;
+
+  /* Accent & semantic states */
+  --accent: #E2B765;
+  --accent-soft: rgba(226, 183, 101, 0.16);
+  --on-accent: #161122;
+  --ok: #34D399;
+  --warn: #F5B942;
+  --bad: #F47280;
+
+  /* Canvas & geometry */
+  --grid: rgba(226, 183, 101, 0.22);
+  --shadow: 0 22px 48px -12px rgba(5, 3, 12, 0.88), inset 0 1px 0 rgba(226, 183, 101, 0.18);
+  --shadow-sm: 0 4px 12px -2px rgba(5, 3, 12, 0.65), inset 0 1px 0 rgba(226, 183, 101, 0.14);
+  --shadow-active: 0 0 0 2px #E2B765, 0 0 28px -2px rgba(226, 183, 101, 0.34);
+  --radius: 12px;
+  --radius-sm: 7px;
+  --radius-pill: 9999px;
+
+  /* Category tints: Sapphire, Burnished Gold, Emerald, Amethyst */
+  --cat-1: #60A5FA;
+  --cat-1-soft: rgba(96, 165, 250, 0.16);
+  --cat-2: #E2B765;
+  --cat-2-soft: rgba(226, 183, 101, 0.16);
+  --cat-3: #34D399;
+  --cat-3-soft: rgba(52, 211, 153, 0.16);
+  --cat-4: #C084FC;
+  --cat-4-soft: rgba(192, 132, 252, 0.16);
+
+  /* Theme-character extensions */
+  --panel-blur: 12px;
+  --grid-size: 26px;
+  --node-border-width: 1px;
+  --keycap-shadow: none;
+  --canvas-backdrop:
+    radial-gradient(circle at 50% 45%, rgba(226, 183, 101, 0.08), transparent 54%),
+    radial-gradient(circle at 20% 80%, rgba(192, 132, 252, 0.07), transparent 45%);
+}
+
+/* ==========================================================================
+   5. Hardware Drafting (Warm Editorial Light)
+   ========================================================================== */
+[data-theme="hardware-drafting"] {
+  color-scheme: light;
+
+  /* Core surfaces */
+  --bg: #F6F2EA;
+  --bg-2: #ECE5D8;
+  --surface: #FDFBF6;
+  --surface-2: #F2ECE0;
+
+  /* Borders */
+  --line: #CFC6B4;
+  --line-strong: #5E5A51;
+
+  /* Typography */
+  --text: #1C2127;
+  --muted: #464B52;
+  --faint: #5B5F66;
+
+  /* Accent & semantic states */
+  --accent: #E05A33;
+  --accent-soft: rgba(224, 90, 51, 0.14);
+  --on-accent: #111418;
+  --ok: #1D6360;
+  --warn: #8F600B;
+  --bad: #B9382C;
+
+  /* Canvas & geometry */
+  --grid: #BEB4A0;
+  --shadow: 0 3px 0 0 rgba(28, 33, 39, 0.14), 0 10px 24px -10px rgba(28, 33, 39, 0.14);
+  --shadow-sm: 0 2px 0 0 rgba(28, 33, 39, 0.18);
+  --shadow-active: 0 0 0 2px #E05A33, 0 4px 0 0 rgba(224, 90, 51, 0.28);
+  --radius: 8px;
+  --radius-sm: 6px;
+  --radius-pill: 6px;
+
+  /* Category tints: Deep Teal, Terracotta, Ochre, Drafting Slate */
+  --cat-1: #1D6360;
+  --cat-1-soft: rgba(29, 99, 96, 0.13);
+  --cat-2: #E05A33;
+  --cat-2-soft: rgba(224, 90, 51, 0.13);
+  --cat-3: #996C14;
+  --cat-3-soft: rgba(212, 155, 42, 0.20);
+  --cat-4: #334E68;
+  --cat-4-soft: rgba(51, 78, 104, 0.13);
+
+  /* Theme-character extensions */
+  --panel-blur: 0px;
+  --grid-size: 20px;
+  --node-border-width: 1.5px;
+  --keycap-shadow: 0 2px 0 0 #1C2127;
+  --canvas-backdrop: none;
+}
+
+/* ==========================================================================
+   Reduced Motion Accessibility
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  :root,
+  [data-theme] {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

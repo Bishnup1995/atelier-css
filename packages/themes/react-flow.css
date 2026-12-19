@@ -1,0 +1,159 @@
+/*
+ * atelier-css — Optional React Flow (@xyflow/react) theme overrides
+ * Import after "@xyflow/react/dist/style.css" and "atelier-css/tokens.css".
+ */
+
+.react-flow {
+  background-color: var(--bg);
+  background-image: var(--canvas-backdrop);
+  color: var(--text);
+  font-family: var(--font-sans);
+  --xy-background-color: var(--bg);
+  --xy-background-pattern-dots-color-default: var(--grid);
+  --xy-background-pattern-lines-color-default: var(--grid);
+  --xy-edge-stroke-default: var(--line-strong);
+  --xy-edge-stroke-selected-default: var(--accent);
+  --xy-connectionline-stroke-default: var(--accent);
+  --xy-node-color-default: var(--text);
+  --xy-node-background-color-default: var(--surface);
+  --xy-node-border-default: var(--node-border-width) solid var(--line);
+  --xy-node-boxshadow-selected-default: var(--shadow-active);
+  --xy-handle-background-color-default: var(--surface);
+  --xy-handle-border-color-default: var(--line-strong);
+  --xy-controls-button-background-color-default: var(--surface);
+  --xy-controls-button-background-color-hover-default: var(--surface-2);
+  --xy-controls-button-color-default: var(--text);
+  --xy-controls-button-color-hover-default: var(--accent);
+  --xy-controls-button-border-color-default: var(--line);
+  --xy-minimap-background-color-default: var(--surface);
+  --xy-minimap-mask-background-color-default: color-mix(in srgb, var(--bg) 68%, transparent);
+  --xy-minimap-node-background-color-default: var(--surface-2);
+  --xy-minimap-node-stroke-color-default: var(--line-strong);
+}
+
+/* Default & custom node shell polish */
+.react-flow__node-default,
+.react-flow__node-input,
+.react-flow__node-output {
+  background: var(--surface);
+  color: var(--text);
+  border: var(--node-border-width) solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(var(--panel-blur));
+  -webkit-backdrop-filter: blur(var(--panel-blur));
+  transition:
+    border-color var(--motion-fast) var(--ease-standard),
+    box-shadow var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard);
+}
+
+.react-flow__node.selected .react-flow__node-default,
+.react-flow__node.selected .react-flow__node-input,
+.react-flow__node.selected .react-flow__node-output,
+.react-flow__node-default.selected {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-active);
+}
+
+/* Handles */
+.react-flow__handle {
+  width: 9px;
+  height: 9px;
+  background: var(--surface);
+  border: 2px solid var(--line-strong);
+  transition:
+    background-color var(--motion-fast) var(--ease-standard),
+    border-color var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard);
+}
+
+.react-flow__handle:hover,
+.react-flow__node.selected .react-flow__handle {
+  background: var(--accent);
+  border-color: var(--surface);
+}
+
+/* Edges & Edge Labels */
+.react-flow__edge-path {
+  stroke: var(--line-strong);
+  stroke-width: 1.75px;
+  transition: stroke var(--motion-fast) var(--ease-standard);
+}
+
+.react-flow__edge.selected .react-flow__edge-path,
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: var(--accent);
+  stroke-width: 2.25px;
+}
+
+.react-flow__edge-text {
+  fill: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+}
+
+.react-flow__edge-textbg {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1px;
+  rx: 5px;
+  ry: 5px;
+}
+
+/* Selection box */
+.react-flow__selection {
+  background: var(--accent-soft);
+  border: 1px dashed var(--accent);
+}
+
+/* Controls */
+.react-flow__controls {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(var(--panel-blur));
+  -webkit-backdrop-filter: blur(var(--panel-blur));
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: transparent;
+  color: var(--text);
+  border-bottom: 1px solid var(--line);
+  transition: background-color var(--motion-fast) var(--ease-standard);
+}
+
+.react-flow__controls-button:hover {
+  background: var(--surface-2);
+  color: var(--accent);
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor;
+}
+
+/* Minimap */
+.react-flow__minimap {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(var(--panel-blur));
+  -webkit-backdrop-filter: blur(var(--panel-blur));
+  overflow: hidden;
+}
+
+.react-flow__attribution {
+  background: var(--surface) !important;
+  color: var(--faint) !important;
+  border-top-left-radius: var(--radius-sm);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+  font-size: 10px;
+}
+
+.react-flow__attribution a {
+  color: var(--muted);
+}

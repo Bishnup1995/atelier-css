@@ -1,0 +1,150 @@
+/*
+ * atelier-css — Opt-in plug-and-play surface & control primitives
+ * Import alongside atelier-css/tokens.css:
+ *   @import "atelier-css/tokens.css";
+ *   @import "atelier-css/surfaces.css";
+ */
+
+.atelier-canvas {
+  background-color: var(--bg);
+  background-image: var(--canvas-backdrop);
+  color: var(--text);
+  font-family: var(--font-sans);
+}
+
+.atelier-panel {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(var(--panel-blur));
+  -webkit-backdrop-filter: blur(var(--panel-blur));
+}
+
+.atelier-card {
+  background: var(--surface-2);
+  color: var(--text);
+  border: var(--node-border-width) solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--keycap-shadow);
+  transition:
+    border-color var(--motion-fast) var(--ease-standard),
+    box-shadow var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard);
+}
+
+.atelier-card:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.atelier-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 7px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(var(--panel-blur));
+  -webkit-backdrop-filter: blur(var(--panel-blur));
+}
+
+.atelier-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--keycap-shadow);
+  transition:
+    background-color var(--motion-fast) var(--ease-standard),
+    border-color var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard);
+}
+
+.atelier-btn:hover:not(:disabled) {
+  border-color: var(--line-strong);
+}
+
+.atelier-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.atelier-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.atelier-btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: transparent;
+}
+
+.atelier-btn-primary:hover:not(:disabled) {
+  border-color: transparent;
+  filter: brightness(1.06);
+}
+
+.atelier-input {
+  width: 100%;
+  padding: 7px 10px;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  transition: border-color var(--motion-fast) var(--ease-standard);
+}
+
+.atelier-input:hover {
+  border-color: var(--line-strong);
+}
+
+.atelier-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.atelier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.atelier-cat-1 {
+  background: var(--cat-1-soft);
+  color: var(--cat-1);
+}
+.atelier-cat-2 {
+  background: var(--cat-2-soft);
+  color: var(--cat-2);
+}
+.atelier-cat-3 {
+  background: var(--cat-3-soft);
+  color: var(--cat-3);
+}
+.atelier-cat-4 {
+  background: var(--cat-4-soft);
+  color: var(--cat-4);
+}

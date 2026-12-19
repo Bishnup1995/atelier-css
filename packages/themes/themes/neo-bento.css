@@ -1,0 +1,61 @@
+/* atelier-css — Neo-Tactile Bento (Light) | License: MIT */
+
+:root,
+[data-theme="neo-bento"] {
+  color-scheme: light;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --bg: #F3F5F9;
+  --bg-2: #E8EDF5;
+  --surface: #FFFFFF;
+  --surface-2: #F7F9FC;
+
+  --line: #DCE3EE;
+  --line-strong: #76859C;
+
+  --text: #111827;
+  --muted: #475569;
+  --faint: #57657A;
+
+  --accent: #4F46E5;
+  --accent-soft: rgba(79, 70, 229, 0.11);
+  --on-accent: #FFFFFF;
+  --ok: #0F766E;
+  --warn: #B45309;
+  --bad: #DC2626;
+
+  --grid: #C5D0E0;
+  --shadow: 0 12px 32px -10px rgba(15, 23, 42, 0.09), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 6px -1px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-active: 0 0 0 3px rgba(79, 70, 229, 0.22), 0 14px 28px -8px rgba(79, 70, 229, 0.20);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 9999px;
+
+  --cat-1: #4F46E5;
+  --cat-1-soft: rgba(79, 70, 229, 0.12);
+  --cat-2: #0891B2;
+  --cat-2-soft: rgba(8, 145, 178, 0.12);
+  --cat-3: #7C3AED;
+  --cat-3-soft: rgba(124, 58, 237, 0.12);
+  --cat-4: #E11D48;
+  --cat-4-soft: rgba(225, 29, 72, 0.12);
+
+  --panel-blur: 0px;
+  --grid-size: 22px;
+  --node-border-width: 1px;
+  --keycap-shadow: none;
+  --canvas-backdrop: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root,
+  [data-theme="neo-bento"] {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+  }
+}

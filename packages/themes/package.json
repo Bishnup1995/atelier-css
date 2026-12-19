@@ -1,0 +1,59 @@
+{
+  "name": "atelier-css",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Lightweight, zero-dependency CSS custom property theme pack (5 cohesive themes) for modern web apps and node-graph / React Flow canvas editors.",
+  "license": "MIT",
+  "keywords": [
+    "css",
+    "themes",
+    "design-tokens",
+    "css-variables",
+    "custom-properties",
+    "react-flow",
+    "node-graph",
+    "canvas",
+    "tailwind",
+    "dark-mode"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./tokens.css",
+  "style": "./tokens.css",
+  "exports": {
+    ".": "./tokens.css",
+    "./tokens.css": "./tokens.css",
+    "./surfaces.css": "./surfaces.css",
+    "./tailwind.css": "./tailwind.css",
+    "./react-flow.css": "./react-flow.css",
+    "./theme": {
+      "types": "./theme.d.ts",
+      "import": "./theme.js"
+    },
+    "./themes/neo-bento.css": "./themes/neo-bento.css",
+    "./themes/obsidian-aurora.css": "./themes/obsidian-aurora.css",
+    "./themes/cyber-blueprint.css": "./themes/cyber-blueprint.css",
+    "./themes/arcane-architect.css": "./themes/arcane-architect.css",
+    "./themes/hardware-drafting.css": "./themes/hardware-drafting.css"
+  },
+  "files": [
+    "tokens.css",
+    "surfaces.css",
+    "tailwind.css",
+    "react-flow.css",
+    "theme.js",
+    "theme.d.ts",
+    "themes",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bishnup1995/atelier-css.git",
+    "directory": "packages/themes"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

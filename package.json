@@ -1,0 +1,14 @@
+{
+  "name": "atelier-css-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for atelier-css theme pack and interactive canvas preview app",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npm --prefix demo run dev",
+    "build": "npm --prefix demo run build",
+    "preview": "npm --prefix demo run preview",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "pack:themes": "npm pack ./packages/themes --dry-run"
+  }
+}

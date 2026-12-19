@@ -1,0 +1,59 @@
+/* atelier-css — Hardware Drafting (Warm Editorial Light) | License: MIT */
+
+[data-theme="hardware-drafting"] {
+  color-scheme: light;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --bg: #F6F2EA;
+  --bg-2: #ECE5D8;
+  --surface: #FDFBF6;
+  --surface-2: #F2ECE0;
+
+  --line: #CFC6B4;
+  --line-strong: #5E5A51;
+
+  --text: #1C2127;
+  --muted: #464B52;
+  --faint: #5B5F66;
+
+  --accent: #E05A33;
+  --accent-soft: rgba(224, 90, 51, 0.14);
+  --on-accent: #111418;
+  --ok: #1D6360;
+  --warn: #8F600B;
+  --bad: #B9382C;
+
+  --grid: #BEB4A0;
+  --shadow: 0 3px 0 0 rgba(28, 33, 39, 0.14), 0 10px 24px -10px rgba(28, 33, 39, 0.14);
+  --shadow-sm: 0 2px 0 0 rgba(28, 33, 39, 0.18);
+  --shadow-active: 0 0 0 2px #E05A33, 0 4px 0 0 rgba(224, 90, 51, 0.28);
+  --radius: 8px;
+  --radius-sm: 6px;
+  --radius-pill: 6px;
+
+  --cat-1: #1D6360;
+  --cat-1-soft: rgba(29, 99, 96, 0.13);
+  --cat-2: #E05A33;
+  --cat-2-soft: rgba(224, 90, 51, 0.13);
+  --cat-3: #996C14;
+  --cat-3-soft: rgba(212, 155, 42, 0.20);
+  --cat-4: #334E68;
+  --cat-4-soft: rgba(51, 78, 104, 0.13);
+
+  --panel-blur: 0px;
+  --grid-size: 20px;
+  --node-border-width: 1.5px;
+  --keycap-shadow: 0 2px 0 0 #1C2127;
+  --canvas-backdrop: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="hardware-drafting"] {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+  }
+}

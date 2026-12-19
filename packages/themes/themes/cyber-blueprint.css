@@ -1,0 +1,62 @@
+/* atelier-css — Cyber-Blueprint (Dark Futuristic HUD) | License: MIT */
+
+[data-theme="cyber-blueprint"] {
+  color-scheme: dark;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --bg: #050A18;
+  --bg-2: #081226;
+  --surface: rgba(10, 22, 46, 0.84);
+  --surface-2: rgba(15, 33, 66, 0.88);
+
+  --line: rgba(34, 211, 238, 0.20);
+  --line-strong: rgba(56, 189, 248, 0.56);
+
+  --text: #E6F4FF;
+  --muted: #93B7DA;
+  --faint: #7EA4CC;
+
+  --accent: #22D3EE;
+  --accent-soft: rgba(34, 211, 238, 0.15);
+  --on-accent: #04101E;
+  --ok: #2DD4BF;
+  --warn: #FBBF24;
+  --bad: #F87171;
+
+  --grid: rgba(34, 211, 238, 0.13);
+  --shadow: 0 20px 44px -10px rgba(2, 6, 18, 0.86), 0 0 24px -8px rgba(34, 211, 238, 0.18), inset 0 1px 0 rgba(34, 211, 238, 0.14);
+  --shadow-sm: 0 4px 12px -2px rgba(2, 6, 18, 0.70), inset 0 1px 0 rgba(34, 211, 238, 0.12);
+  --shadow-active: 0 0 0 2px #22D3EE, 0 0 26px rgba(34, 211, 238, 0.36);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-pill: 9999px;
+
+  --cat-1: #22D3EE;
+  --cat-1-soft: rgba(34, 211, 238, 0.15);
+  --cat-2: #818CF8;
+  --cat-2-soft: rgba(129, 140, 248, 0.16);
+  --cat-3: #2DD4BF;
+  --cat-3-soft: rgba(45, 212, 191, 0.15);
+  --cat-4: #C084FC;
+  --cat-4-soft: rgba(192, 132, 252, 0.16);
+
+  --panel-blur: 14px;
+  --grid-size: 28px;
+  --node-border-width: 1px;
+  --keycap-shadow: none;
+  --canvas-backdrop:
+    radial-gradient(circle at 50% 48%, rgba(34, 211, 238, 0.10), transparent 52%),
+    radial-gradient(circle at 50% 48%, transparent 34%, rgba(34, 211, 238, 0.05) 34.4%, transparent 35%),
+    radial-gradient(circle at 50% 48%, transparent 52%, rgba(99, 102, 241, 0.05) 52.4%, transparent 53%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="cyber-blueprint"] {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+  }
+}

@@ -1,0 +1,54 @@
+/*
+ * atelier-css — Tailwind CSS v4 @theme mapping
+ * Import alongside tokens.css:
+ *   @import "tailwindcss";
+ *   @import "atelier-css/tokens.css";
+ *   @import "atelier-css/tailwind.css";
+ */
+
+@theme inline {
+  /* Surfaces */
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+
+  /* Borders */
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  /* Typography */
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+
+  /* Accent & Status */
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+
+  /* Category Tints */
+  --color-cat-1: var(--cat-1);
+  --color-cat-1-soft: var(--cat-1-soft);
+  --color-cat-2: var(--cat-2);
+  --color-cat-2-soft: var(--cat-2-soft);
+  --color-cat-3: var(--cat-3);
+  --color-cat-3-soft: var(--cat-3-soft);
+  --color-cat-4: var(--cat-4);
+  --color-cat-4-soft: var(--cat-4-soft);
+
+  /* Canvas & Geometry */
+  --color-grid: var(--grid);
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-sm);
+  --shadow-panel: var(--shadow);
+  --shadow-control: var(--shadow-sm);
+  --shadow-active: var(--shadow-active);
+
+  /* Fonts */
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}

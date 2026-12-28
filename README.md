@@ -30,16 +30,31 @@ Swap between **5 high-craft, WCAG AA–verified themes** by changing a single `d
 
 ## Installation
 
+`atelier-css` is not on npm yet, so install it from this repository.
+
+**npm:** run these in your project's folder:
+
 ```bash
-npm install atelier-css
-# or
-pnpm add atelier-css
-# or
-yarn add atelier-css
+git clone --depth 1 https://github.com/Bishnup1995/atelier-css.git
+npm pack ./atelier-css/packages/themes
+npm install ./atelier-css-0.1.0.tgz
 ```
 
-> **Using from GitHub before npm publish:**
-> You can also install directly from this repo or copy `packages/themes/tokens.css` straight into your project.
+Then delete the cloned `atelier-css` folder and commit `atelier-css-0.1.0.tgz` with your project, because `package.json` now points to it.
+
+**pnpm:**
+
+```bash
+pnpm add "github:Bishnup1995/atelier-css#path:/packages/themes"
+```
+
+**No install:** copy [`packages/themes/tokens.css`](./packages/themes/tokens.css) into your project, or try it in a plain HTML page:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Bishnup1995/atelier-css@main/packages/themes/tokens.css" />
+```
+
+> `npm install github:Bishnup1995/atelier-css` does not work: npm installs the whole repository instead of the theme package, so the imports below are not found.
 
 ---
 

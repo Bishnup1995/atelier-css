@@ -8,9 +8,7 @@ Lightweight, zero-dependency, MIT-licensed CSS custom property theme pack with *
 
 ## Install
 
-```bash
-npm install atelier-css
-```
+Not on npm yet. Install it from GitHub with the steps in the [main README](https://github.com/Bishnup1995/atelier-css#installation).
 
 ## Usage
 
